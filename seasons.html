@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пори року</title>
+</head>
+<body>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        transition: 0.5s;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    p {
+        font-size: 20px;
+        max-width: 600px;
+        margin: 20px auto;
+    }
+
+    img {
+        width: 400px;
+        max-width: 90%;
+        border-radius: 10px;
+    }
+
+    .buttons {
+        margin-top: 20px;
+    }
+
+    button {
+        padding: 10px 20px;
+        margin: 5px;
+        font-size: 18px;
+        cursor: pointer;
+        border: none;
+        border-radius: 5px;
+    }
+</style>
+
+<body id="page">
+
+    <h1 id="title">Літо</h1>
+
+    <p id="text">
+        Літо — найтепліша пора року. У цей час світить яскраве сонце,
+        люди відпочивають та насолоджуються канікулами.
+    </p>
+
+    <img id="image"
+         src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800"
+         alt="Літо">
+
+    <div class="buttons">
+        <button onclick="changeSeason('spring')">Весна</button>
+        <button onclick="changeSeason('summer')">Літо</button>
+        <button onclick="changeSeason('autumn')">Осінь</button>
+        <button onclick="changeSeason('winter')">Зима</button>
+    </div>
+
+<script>
+function changeSeason(season) {
+    const title = document.getElementById("title");
+    const text = document.getElementById("text");
+    const image = document.getElementById("image");
+    const page = document.getElementById("page");
+
+    if (season === "spring") {
+        title.textContent = "Весна";
+        text.textContent =
+            "Весна — пора пробудження природи. Розквітають квіти, а дерева вкриваються зеленим листям.";
+        page.style.backgroundColor = "#90EE90";
+        image.src = "https://images.unsplash.com/photo-1527061011665-3652c757a4d4?w=800";
+    }
+
+    if (season === "summer") {
+        title.textContent = "Літо";
+        text.textContent =
+            "Літо — найтепліша пора року. У цей час світить яскраве сонце, люди відпочивають та насолоджуються канікулами.";
+        page.style.backgroundColor = "#FFD700";
+        image.src = "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800";
+    }
+
+    if (season === "autumn") {
+        title.textContent = "Осінь";
+        text.textContent =
+            "Восени листя жовтіє та опадає. Природа готується до зими, а дні стають прохолоднішими.";
+        page.style.backgroundColor = "#D2691E";
+        image.src = "https://images.unsplash.com/photo-1507371341162-763b5e419408?w=800";
+    }
+
+    if (season === "winter") {
+        title.textContent = "Зима";
+        text.textContent =
+            "Зима приносить сніг і морози. У цю пору року можна кататися на санчатах та ліпити сніговиків.";
+        page.style.backgroundColor = "#E0FFFF";
+        image.src = "https://images.unsplash.com/photo-1483664852095-d6cc6870702d?w=800";
+    }
+}
+</script>
+
+</body>
+</html>
